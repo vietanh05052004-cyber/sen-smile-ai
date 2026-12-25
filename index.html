@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sen Smile AI Command Center</title>
+<meta name="description" content="Phòng Marketing AI của Nha khoa Sen Smile: 14 nhân sự AI soạn nội dung, con người duyệt và đăng.">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Sen Smile AI Command Center">
+<meta property="og:description" content="14 nhân sự AI soạn nội dung, con người duyệt và đăng.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<style>
+:root{--xanh:#054BA0;--dam:#04397A;--nhat:#E6EEF8;--giay:#F7FAFD;--chu:#14233A;--chu2:#4A5C75;--vien:#D3DEEA;--nguoi:#FFD36B;--la:30px 7px 30px 7px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--giay);color:var(--chu);font:17px/1.65 "Be Vietnam Pro","Segoe UI",system-ui,sans-serif}
+.g{max-width:1160px;margin:0 auto;padding:0 32px}
+h1,h2,h3,p,ol,ul,dl,dd{margin:0;padding:0}ol,ul{list-style:none}
+h1,h2{text-wrap:balance;letter-spacing:-.02em}
+h2{font-size:clamp(26px,3.2vw,36px);line-height:1.2;font-weight:700}
+.dan{color:var(--chu2);max-width:62ch;margin-top:14px}
+
+.dau{background:var(--xanh);color:#fff;padding:28px 0 72px}
+.ten{display:flex;align-items:center;gap:14px;font-weight:600}
+.ten span{background:#fff;border-radius:16px 4px 16px 4px;padding:7px;display:flex}.ten img{display:block;width:44px;height:auto}
+h1{font-size:clamp(36px,6.2vw,72px);line-height:1.08;font-weight:700;margin-top:72px;max-width:17ch}h1 span{display:block}
+.dau .loi{font-size:clamp(17px,1.6vw,20px);max-width:56ch;margin-top:24px;color:#E3EDF9}
+
+.day{display:grid;grid-template-columns:repeat(7,1fr);margin-top:64px;position:relative}
+.day li{position:relative;padding-right:18px}
+.day li::before{content:"";position:absolute;top:29px;left:0;width:100%;height:2px;background:#5D8FCB}
+.day li:nth-child(n+7)::before{display:none}
+.so{position:relative;display:grid;place-items:center;width:60px;height:60px;border-radius:var(--la);background:var(--xanh);border:2px solid #9FC1E8;font-weight:700;font-size:21px}
+.nguoi .so{background:var(--nguoi);border-color:var(--nguoi);color:#3B2A00}
+.day b{display:block;margin-top:16px;font-weight:600;line-height:1.35}
+.day small{display:block;font-size:14.5px;line-height:1.5;color:#D5E3F4;margin-top:6px}
+.day .cham{position:absolute;padding:0;top:23px;left:0;width:14px;height:14px;border-radius:50%;background:#fff;z-index:1;animation:chay 5s cubic-bezier(.5,0,.2,1) .6s both}
+@keyframes chay{from{left:60px;opacity:0}8%{opacity:1}92%{opacity:1}to{left:calc(500%/7 - 18px);opacity:0}}
+.chu-giai{display:flex;align-items:center;gap:10px;margin-top:36px;font-size:15px;color:#E3EDF9}
+.chu-giai i{width:20px;height:20px;border-radius:10px 3px 10px 3px;background:var(--nguoi);flex:none}
+
+section{padding:88px 0 0}
+.phong{margin-top:40px;border-top:1px solid var(--vien)}
+.phong>div{display:grid;grid-template-columns:200px 1fr;gap:32px;padding:26px 0;border-bottom:1px solid var(--vien)}
+.phong dt{font-weight:600;color:var(--xanh);font-size:19px}
+.phong dd ul{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px 32px}
+.phong b{display:block;font-weight:600}.phong span{color:var(--chu2);font-size:15.5px;line-height:1.5;display:block}
+
+.hai{display:grid;grid-template-columns:1fr 1fr;gap:72px}
+.khong li{padding:18px 0;border-bottom:1px solid var(--vien)}.khong li:first-child{margin-top:18px}
+.khong b{font-weight:600}.khong span{display:block;color:var(--chu2);font-size:16px}
+.thang{margin-top:36px}
+.thang .vach{display:grid;grid-template-columns:80fr 10fr 10fr;gap:3px;height:46px}
+.thang .vach i{background:#C9D6E6}.thang .vach i:first-child{border-radius:23px 0 0 6px}.thang .vach i:nth-child(2){background:var(--nguoi)}.thang .vach i:last-child{background:var(--xanh);border-radius:0 6px 23px 0}
+.thang li{display:grid;grid-template-columns:18px 92px 1fr;gap:12px;align-items:baseline;margin-top:16px}
+.thang li i{width:14px;height:14px;border-radius:7px 2px 7px 2px;background:#C9D6E6}.thang li:nth-child(2) i{background:var(--nguoi)}.thang li:nth-child(3) i{background:var(--xanh)}
+.thang li b{font-weight:600;white-space:nowrap}
+
+footer{margin-top:96px;background:var(--nhat);padding:36px 0;font-size:15.5px;color:var(--chu2)}
+footer p{max-width:72ch}
+@media(max-width:960px){
+ .day{grid-template-columns:1fr;margin-top:48px}
+ .day li{display:grid;grid-template-columns:60px 1fr;column-gap:18px;padding:0 0 26px}
+ .day li::before{top:0;left:29px;width:2px;height:100%}
+ .day b{margin-top:4px}.day small{grid-column:2}.so{grid-row:1/3}.day .cham{display:none}
+ .hai{grid-template-columns:1fr;gap:72px}
+}
+@media(max-width:640px){.g{padding:0 20px}h1{margin-top:52px}.phong>div{grid-template-columns:1fr;gap:12px}section{padding-top:68px}}
+@media(prefers-reduced-motion:reduce){.day .cham{display:none}}
+</style>
+</head>
+<body>
+<header class="dau"><div class="g">
+  <div class="ten"><span><img src="logo.png" width="228" height="200" alt="Logo Nha khoa Sen Smile"></span>Sen Smile AI Command Center</div>
+  <h1>AI soạn bài, <span>con người quyết định đăng</span></h1>
+  <p class="loi">Đây là phòng Marketing AI của Nha khoa Sen Smile. Mười bốn nhân sự AI nghiên cứu, viết và kiểm nội dung. Mỗi bài trong hệ thống đi qua bảy bước, và không bài nào tự lên mạng.</p>
+  <ol class="day">
+    <li class="nguoi"><span class="so">1</span><b>Giao việc</b><small>Quản lý mô tả việc bằng lời thường. AI Manager chia thành từng đầu việc.</small></li>
+    <li><span class="so">2</span><b>AI viết</b><small>Nhân sự đúng chuyên môn soạn bản đầu, ghi rõ chỗ còn thiếu dữ liệu.</small></li>
+    <li><span class="so">3</span><b>Máy kiểm</b><small>Chương trình soát số điện thoại, địa chỉ, chỗ để trống và lời cam kết.</small></li>
+    <li><span class="so">4</span><b>Kiểm chuyên môn</b><small>AI đối chiếu kho kiến thức, nêu câu cần hỏi bác sĩ.</small></li>
+    <li><span class="so">5</span><b>Kiểm tuân thủ</b><small>AI rà lời quảng cáo và quy định, đề nghị câu thay.</small></li>
+    <li class="nguoi"><span class="so">6</span><b>Người duyệt</b><small>Đọc từng bài rồi duyệt, sửa hoặc trả lại. Không có nút duyệt hàng loạt.</small></li>
+    <li class="nguoi"><span class="so">7</span><b>Người đăng</b><small>Hệ thống nhắc giờ và chuẩn bị sẵn chữ. Người bấm đăng.</small></li>
+    <li class="cham" aria-hidden="true"></li>
+  </ol>
+  <p class="chu-giai"><i></i>Bước màu vàng do con người làm.</p>
+</div></header>
+
+<main class="g">
+<section>
+  <h2>Mười bốn nhân sự AI</h2>
+  <p class="dan">Mỗi nhân sự có một việc riêng. AI chỉ có quyền đọc, không tự sửa tệp hay chạy lệnh trên máy.</p>
+  <dl class="phong">
+    <div><dt>Điều hành</dt><dd><ul><li><b>AI Manager</b><span>Nhận yêu cầu, chia việc, theo dõi tiến độ</span></li></ul></dd></div>
+    <div><dt>Chiến lược</dt><dd><ul><li><b>Research</b><span>Nghiên cứu khách hàng và thị trường</span></li><li><b>Strategy</b><span>Lập kế hoạch chiến dịch</span></li></ul></dd></div>
+    <div><dt>Nội dung</dt><dd><ul><li><b>Content</b><span>Viết bài mạng xã hội và kịch bản video</span></li><li><b>SEO</b><span>Viết bài cho trang web, phân tích tìm kiếm</span></li></ul></dd></div>
+    <div><dt>Sáng tạo</dt><dd><ul><li><b>Design</b><span>Ý tưởng, bố cục và chữ cho ảnh</span></li><li><b>Video</b><span>Kế hoạch quay và dựng</span></li><li><b>Dental 3D</b><span>Kế hoạch mô phỏng 3D nha khoa</span></li></ul></dd></div>
+    <div><dt>Vận hành</dt><dd><ul><li><b>Social Media</b><span>Chuẩn bị gói đăng và lịch</span></li><li><b>Ads</b><span>Phân tích quảng cáo, đề nghị ngân sách</span></li><li><b>Customer Care</b><span>Phân loại câu hỏi, soạn nháp trả lời</span></li></ul></dd></div>
+    <div><dt>Kiểm soát</dt><dd><ul><li><b>Medical Review</b><span>Kiểm nội dung chuyên môn</span></li><li><b>Compliance</b><span>Kiểm quy định và lời quảng cáo</span></li><li><b>Analytics</b><span>Nhận xét số liệu, viết báo cáo</span></li></ul></dd></div>
+  </dl>
+</section>
+
+<section class="hai">
+  <div>
+    <h2>Những việc hệ thống này không tự làm</h2>
+    <ul class="khong">
+      <li><b>Đăng bài</b><span>Bài đã duyệt vẫn chờ người đăng.</span></li>
+      <li><b>Gửi tin cho khách</b><span>AI chỉ soạn nháp, nhân viên đọc rồi gửi.</span></li>
+      <li><b>Chi tiền</b><span>Mọi đề nghị đổi ngân sách phải chờ người quyết.</span></li>
+      <li><b>Xem bệnh án</b><span>Hệ thống không nối với phần mềm bệnh án.</span></li>
+    </ul>
+  </div>
+  <div>
+    <h2>Mỗi bài được chấm trên thang 100</h2>
+    <p class="dan">Điểm giúp người duyệt biết nên đọc kỹ chỗ nào. Bài có lỗi nghiêm trọng bị giữ lại, dù điểm cao.</p>
+    <div class="thang">
+      <div class="vach" aria-hidden="true"><i></i><i></i><i></i></div>
+      <ul><li><i></i><b>Dưới 80</b><span>Trả lại để sửa</span></li><li><i></i><b>80 đến 89</b><span>Chuyển duyệt, kèm lưu ý xem thêm</span></li><li><i></i><b>Từ 90</b><span>Chuyển duyệt</span></li></ul>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="g"><p>Trang này chỉ giới thiệu. Hệ thống là công cụ nội bộ, chạy trên máy tính của phòng Marketing và không mở đăng nhập tại đây.</p></div></footer>
+</body>
+</html>
