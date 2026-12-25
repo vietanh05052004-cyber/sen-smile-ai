@@ -27,6 +27,10 @@ h2{font-size:clamp(26px,3.2vw,36px);line-height:1.2;font-weight:700}
 h1{font-size:clamp(36px,6.2vw,72px);line-height:1.08;font-weight:700;margin-top:72px;max-width:17ch}h1 span{display:block}
 .dau .loi{font-size:clamp(17px,1.6vw,20px);max-width:56ch;margin-top:24px;color:#E3EDF9}
 
+.mo{display:inline-block;margin-top:32px;background:#fff;color:var(--xanh);font-weight:600;text-decoration:none;padding:14px 28px;border-radius:20px 5px 20px 5px}
+.mo:hover{background:var(--nhat)}.mo:focus-visible{outline:3px solid var(--nguoi);outline-offset:3px}
+.ghi{margin-top:12px;font-size:15px;color:#D5E3F4}
+
 .day{display:grid;grid-template-columns:repeat(7,1fr);margin-top:64px;position:relative}
 .day li{position:relative;padding-right:18px}
 .day li::before{content:"";position:absolute;top:29px;left:0;width:100%;height:2px;background:#5D8FCB}
@@ -75,6 +79,8 @@ footer p{max-width:72ch}
   <div class="ten"><span><img src="logo.png" width="228" height="200" alt="Logo Nha khoa Sen Smile"></span>Sen Smile AI Command Center</div>
   <h1>AI soạn bài, <span>con người quyết định đăng</span></h1>
   <p class="loi">Đây là phòng Marketing AI của Nha khoa Sen Smile. Mười bốn nhân sự AI nghiên cứu, viết và kiểm nội dung. Mỗi bài trong hệ thống đi qua bảy bước, và không bài nào tự lên mạng.</p>
+  <a class="mo" href="http://localhost:8800/">Mở dashboard</a>
+  <p class="ghi">Chỉ mở được trên máy tính cài hệ thống, khi START.bat đang chạy. Cần mã PIN.</p>
   <ol class="day">
     <li class="nguoi"><span class="so">1</span><b>Giao việc</b><small>Quản lý mô tả việc bằng lời thường. AI Manager chia thành từng đầu việc.</small></li>
     <li><span class="so">2</span><b>AI viết</b><small>Nhân sự đúng chuyên môn soạn bản đầu, ghi rõ chỗ còn thiếu dữ liệu.</small></li>
@@ -123,6 +129,6 @@ footer p{max-width:72ch}
 </section>
 </main>
 
-<footer><div class="g"><p>Trang này chỉ giới thiệu. Hệ thống là công cụ nội bộ, chạy trên máy tính của phòng Marketing và không mở đăng nhập tại đây.</p></div></footer>
+<footer><div class="g"><p>Hệ thống là công cụ nội bộ, chạy trên máy tính của phòng Marketing. Dữ liệu và bài viết không nằm trên trang này.</p></div></footer>
 </body>
 </html>
